@@ -30,7 +30,7 @@
 <body>
 
     <div class="login-box">
-        <h3 class="text-center mb-4">Login</h3>
+        <h3 class="text-center mb-4">Login in to my Assignment</h3>
 
         <form action="/login" method="POST">
             @csrf
